@@ -116,7 +116,7 @@ export const ProjectData = [
     dataVizOrder: 6,
   },
   {
-    projectTitle: 'Tactical Access',
+    projectTitle: 'ICEYE Tactical Access',
     client: '__ICEYE__ _(satellite & SAR Data)_',
     description:
       'A __geospatial intelligence__ platform for ordering and accessing __real-time satellite data__ to support situational awareness and rapid decision-making.',
