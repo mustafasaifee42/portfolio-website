@@ -3,7 +3,7 @@ export const ProjectData = [
     projectTitle: 'SDG 16 - Global Progress Report 2026',
     client: '__United Nations Development Programme__',
     description:
-      'A __scrollytelling report__ on where the world stands on peaceful, just and inclusive societies, and how far there is left to go.',
+      'A __scrollytelling report__ on where the world stands on peaceful, just and inclusive societies. I led the design and development of data visualization.',
     tags: ['Data visualization', 'Data storytelling'],
     color: 'blue',
     role: 'Data visualization, front-end development',
@@ -20,7 +20,7 @@ export const ProjectData = [
     projectTitle: 'Funding Windows 2025 Annual Report',
     client: '__United Nations Development Programme__',
     description:
-      'An interactive annual report tracing flexible and earmarked funding across 121 countries and territories.',
+      'An interactive annual report tracing how __flexible and earmarked funding__ reached programmes across __121 countries and territories__.',
     tags: ['Data visualization', 'Digital report'],
     color: 'blue',
     role: 'Data visualization, front-end development',
@@ -35,7 +35,7 @@ export const ProjectData = [
     projectTitle: 'Women in Judiciary',
     client: '__United Nations Development Programme__',
     description:
-      "A data platform on women's representation in the judiciary around the world.",
+      "A data platform on __women's representation in the judiciary__ around the world, with interactive charts designed and built in React.",
     tags: ['Data visualization', 'Data platform'],
     color: 'blue',
     role: 'Data visualization, front-end development',
@@ -50,7 +50,7 @@ export const ProjectData = [
     projectTitle: 'UNDP Data Futures Exchange',
     client: '__United Nations Development Programme__',
     description:
-      'An __open-source data innovation for development impact__ to support policy decisions that accelerate sustainable development.',
+      "UNDP's flagship public data platform, with __1M+ page visits and 225K+ users__. I lead research, product strategy, UX and implementation with a cross-functional team.",
     tags: ['International development', 'Data platform', 'Data visualization'],
     color: 'blue',
     role: 'Product lead',
@@ -67,7 +67,7 @@ export const ProjectData = [
     projectTitle: 'UNDP Data viz Library',
     client: '__United Nations Development Programme__',
     description:
-      'Open-source React and D3 chart and map components behind __50+ UNDP data products__.',
+      'Open-source React and D3 chart and map components that I designed and built, now behind __50+ UNDP data products__.',
     tags: ['Data visualization', 'Charting library', 'Maps', 'React', 'D3'],
     color: 'blue',
     role: 'Data visualization design, front-end development',
@@ -82,10 +82,10 @@ export const ProjectData = [
     projectTitle: 'VR Ohjus',
     client: '__VR Group__ _(Finnish railways)_',
     description:
-      'A real-time monitoring platform for __railway operations__, enabling operators to __track network status and respond to disruptions__.',
+      "Live tube maps of Helsinki's rail network that show __train position and delay at once__, designed with dispatchers to reduce cognitive load under time pressure.",
     tags: ['Rail transport', 'Real-time monitoring', 'Data visualization'],
     color: 'green',
-    role: 'UI/UX design, front-end dev',
+    role: 'UI/UX design, front-end development',
     image: './imgs/covers/03.png',
     linkText: 'View case study',
     iconType: 'pdf',
@@ -99,7 +99,7 @@ export const ProjectData = [
     projectTitle: 'OmaFingrid',
     client: '__Fingrid__ _(electricity transmission operator)_',
     description:
-      "Interactive maps and graphs of Finland's electricity grid, built for everyone from grid operators to financial analysts",
+      'Interactive maps and graphs that surface __real-time grid usage, generation and consumption__ for users ranging from grid operators to financial analysts.',
     tags: [
       'Electricity grid monitoring',
       'Energy analytics',
@@ -107,7 +107,7 @@ export const ProjectData = [
       'B2B',
     ],
     color: 'red',
-    role: 'UI/UX design',
+    role: 'Design lead',
     image: './imgs/covers/02.png',
     linkText: 'View case study',
     iconType: 'pdf',
@@ -119,7 +119,7 @@ export const ProjectData = [
     projectTitle: 'ICEYE Tactical Access',
     client: '__ICEYE__ _(satellite & SAR Data)_',
     description:
-      'A __geospatial intelligence__ platform for ordering and accessing __real-time satellite data__ to support situational awareness and rapid decision-making.',
+      'A map-based portal for ordering and tracking __real-time satellite imagery__. I led the design from research to launch; __5+ enterprise customers__ moved off legacy workflows within 6 months.',
     tags: [
       'Satellite data',
       'Geospatial intelligence',
@@ -127,7 +127,7 @@ export const ProjectData = [
       'B2B',
     ],
     color: 'cyan',
-    role: 'Design lead',
+    role: 'Design lead (sole designer)',
     image: './imgs/covers/08.png',
     linkText: 'Learn more',
     link: 'https://www.iceye.com/sar-data/tactical-access',
@@ -141,10 +141,10 @@ export const ProjectData = [
     projectTitle: 'UNDP Design System for React',
     client: '__United Nations Development Programme__',
     description:
-      'An open-source reusable __React component library__ and __design token system__ to standardize UI development across UNDP digital platforms.',
+      "An open-source __React component library__ and token system that gives teams one consistent way to build UNDP's digital products, used across __80+ projects__.",
     tags: ['Design system', 'UI library', 'React', 'Shadcn', 'Tailwind'],
     color: 'blue',
-    role: 'UI/UX design, front-end development',
+    role: 'Architect and lead',
     image: './imgs/covers/05.png',
     linkText: 'Explore the design system',
     link: 'https://react.design.undp.org/',
@@ -158,7 +158,7 @@ export const ProjectData = [
     projectTitle: 'Aiven for Clickhouse',
     client: '__Aiven__ _(data infrastructure platform)_',
     description:
-      'A __managed cloud data warehouse__ based on open source ClickHouse - a fast, resource effective, columnar database.',
+      'Self-service UX for a managed ClickHouse data warehouse. Working from research with data engineers, I designed __query testing, deployment and observability dashboards__ as one flow.',
     tags: ['Clickhouse', 'Developer tool', 'Developer experience'],
     color: 'orange',
     role: 'End-to-end UX',
@@ -175,7 +175,7 @@ export const ProjectData = [
     projectTitle: 'Aiven Klaw',
     client: '__Aiven__ _(data infrastructure platform)_',
     description:
-      'A self-service platform for __managing and accessing Kafka data streams__, enabling developers to work with real-time data more efficiently.',
+      'A self-service tool for __Kafka topic management__ that turns complex governance rules into a clear, usable interface for developers.',
     tags: [
       'Data streaming',
       'Apache Kafka',
@@ -183,7 +183,7 @@ export const ProjectData = [
       'Developer experience',
     ],
     color: 'orange',
-    role: 'UI/UX design',
+    role: 'Owned UX',
     image: './imgs/covers/09.png',
     linkText: 'Learn more about Klaw',
     iconType: 'video',
@@ -195,14 +195,14 @@ export const ProjectData = [
     projectTitle: 'OnWatchScout',
     client: '__MacGregor__ _(cargo & load handling solutions)_',
     description:
-      'A situational awareness platform that provides __real-time vessel monitoring and operational insights__ to enhance maritime safety and decision-making',
+      'Predictive maintenance for offshore vessel equipment. From interviews with __maritime crews__, I designed the monitoring views and diagnostic illustrations that flag components before they fail.',
     tags: [
       'Maritime analytics',
       'Operational dashboard',
       'Data visualization',
       'B2B',
     ],
-    role: 'UI/UX design',
+    role: 'Sole designer',
     color: 'cyan',
     image: './imgs/covers/01.png',
     linkText: 'View case study',
