@@ -1,16 +1,17 @@
-This is a React + TypeScript + Vite project powered by Tailwind CSS, and the UNDP Design System, bootstrapped with [@undp/create-app](https://www.npmjs.com/package/@undp/create-app). 
+This is a React + TypeScript + Vite project powered by Tailwind CSS, and the UNDP Design System, bootstrapped with [@undp/create-app](https://www.npmjs.com/package/@undp/create-app).
 
 It includes:
-* React 19.x with React compiler
-* UNDP Design System
-* Routing with [TanStack Router](https://tanstack.com/router)
-* Data fetching with [TanStack Query](https://tanstack.com/query)
-* TailwindCSS
-* Code linting and formatting via ESLint and Prettier
+
+- React 19.x with React compiler
+- UNDP Design System
+- Routing with [TanStack Router](https://tanstack.com/router)
+- Data fetching with [TanStack Query](https://tanstack.com/query)
+- TailwindCSS
+- Code linting and formatting via ESLint and Prettier
 
 ## 🧩 Installation
 
-This project uses `npm`. 
+This project uses `npm`.
 
 For installation you will need to install `node` and `npm`, if you don't already have it. `node` and `npm` can be installed from [here](https://nodejs.org/en/download/).
 
@@ -41,8 +42,9 @@ The page will reload if you make edits. You will also see any lint errors in the
 This project uses ESLint integrated with Prettier to automatically format and lint your code.
 
 If you’re using Visual Studio Code, install:
-* [ESLint extension](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
-* [Prettier extension](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
+
+- [ESLint extension](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
+- [Prettier extension](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
 
 Your editor should now show linting errors and automatically fix issues where possible.
 
@@ -63,7 +65,7 @@ Example: add an `/about` route:
 ```tsx
 const aboutRoute = createRoute({
   getParentRoute: () => rootRoute,
-  path: "/about",
+  path: '/about',
   component: () => <h1>About</h1>,
 });
 ```
@@ -77,11 +79,11 @@ const routeTree = rootRoute.addChildren([indexRoute, aboutRoute]);
 You can define your component in another file:
 
 ```tsx
-import About from "./components/About.tsx";
+import About from './components/About.tsx';
 
 const aboutRoute = createRoute({
   getParentRoute: () => rootRoute,
-  path: "/about",
+  path: '/about',
   component: About,
 });
 ```
@@ -95,9 +97,9 @@ Now that you have two routes you can use a `Link` component to navigate between 
 Use the `Link` component for client-side navigation:
 
 ```tsx
-import { Link } from "@tanstack/react-router";
+import { Link } from '@tanstack/react-router';
 
-<Link to="/about">About</Link>
+<Link to='/about'>About</Link>;
 ```
 
 More info: [Link documentation](https://tanstack.com/router/v1/docs/framework/react/api/router/linkComponent).
