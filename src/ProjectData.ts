@@ -141,8 +141,8 @@ export const ProjectData = [
     projectTitle: 'UNDP Design System for React',
     client: '__United Nations Development Programme__',
     description:
-      "An open-source __React component library__ and token system that gives teams one consistent way to build UNDP's digital products, used across __80+ projects__.",
-    tags: ['Design system', 'UI library', 'React', 'Shadcn', 'Tailwind'],
+      "An open-source __React component library__ and token system used across __80+ projects__ to build UNDP's digital products, with an __AI agent__ that assembles pages from its components __in progress__.",
+    tags: ['Design system', 'UI library', 'React', 'Shadcn', 'Tailwind', 'AI agent'],
     color: 'blue',
     role: 'Architect and lead',
     image: './imgs/covers/05.png',

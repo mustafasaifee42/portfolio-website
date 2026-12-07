@@ -300,10 +300,11 @@ export default function DataVizPage() {
             'Mapbox',
             'Leaflet',
             'Three.js',
-            'Python (Data analysis and pipeline)',
-            'Figma',
-            'Three.js',
             'PowerBI',
+            'Tableau',
+            'Python (Data analysis and pipeline)',
+            'SQL',
+            'Figma',
           ]}
           color='grey-02'
         />
