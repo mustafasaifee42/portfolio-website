@@ -34,13 +34,17 @@ export default function HeaderEl() {
         <div className='flex justify-center gap-6'>
           <Link
             to='/product'
-            className='text-[18px] font-medium hover:opacity-80'
+            className='text-[18px] font-medium hover:text-primary'
+            activeProps={{ className: 'text-primary' }}
+            inactiveProps={{ className: 'text-grey-02' }}
           >
             Product
           </Link>
           <Link
             to='/data-viz'
-            className='text-[18px] font-medium hover:opacity-80'
+            className='text-[18px] font-medium hover:text-primary'
+            activeProps={{ className: 'text-primary' }}
+            inactiveProps={{ className: 'text-grey-02' }}
           >
             Data viz
           </Link>

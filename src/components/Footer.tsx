@@ -1,7 +1,24 @@
 import { Spacer, P, H3 } from '@undp/design-system-react';
 import { Github, Linkedin, Mail, MoveUpRight, PhoneCall } from 'lucide-react';
+import { useLocation } from '@tanstack/react-router';
+
+const RESUMES: { prefix: string; file: string }[] = [
+  { prefix: '/product', file: '/docs/Resume_UX.pdf' },
+  { prefix: '/data-viz', file: '/docs/Resume_DV.pdf' },
+];
+
+const DEFAULT_RESUME = '/docs/Resume.pdf'; 
+
+
+function useResumeUrl() {
+  const pathname = useLocation({ select: (l) => l.pathname });
+  return (
+    RESUMES.find((r) => pathname.startsWith(r.prefix))?.file ?? DEFAULT_RESUME
+  );
+}
 
 export default function FooterEl() {
+  const resumeUrl = useResumeUrl();
   return (
     <>
       <div className='px-6 mx-auto w-full max-w-337'>
@@ -87,7 +104,7 @@ export default function FooterEl() {
               <MoveUpRight size={16} />
             </a>
             <a
-              href='./docs/Resume.pdf'
+              href={resumeUrl}
               target='_blank'
               className='font-sans text-[16px] flex items-center gap-1 bg-transparent'
               rel='noopener noreferrer'

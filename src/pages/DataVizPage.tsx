@@ -47,7 +47,7 @@ export default function DataVizPage() {
               Contact me
             </a>
             <a
-              href='./docs/Resume.pdf'
+              href='./docs/Resume_DV.pdf'
               target='_blank'
               rel='noopener noreferrer'
               className='rounded-full flex gap-2 items-center bg-grey-05 px-6 py-2 text-[18px] border border-grey-01 hover:border-primary hover:text-primary'
